@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Md Shahriyar Mahmoud — Full-Stack Developer specializing in Node.js, PHP, Python, and AI Agent development. Co-founder of RESHOBD and Science Station. Available for freelance work." />
+  <meta name="keywords"
+    content="Full-Stack Developer, Node.js Developer, PHP Developer, AI Agent Engineer, Freelance Developer Bangladesh, Web Developer, Shahriyar Mahmoud" />
+  <meta name="author" content="Md Shahriyar Mahmoud" />
+  <meta name="theme-color" content="#030810" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.sadi.free.nf" />
+  <meta property="og:title" content="Shahriyar Mahmoud — Full-Stack Developer & AI Engineer" />
+  <meta property="og:description"
+    content="Building digital experiences with code & creativity. Node.js · PHP · Python · AI Agents." />
+  <meta property="og:image" content="https://www.sadi.free.nf/og-image.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shahriyar Mahmoud — Full-Stack Developer & AI Engineer" />
+  <meta name="twitter:description" content="Building digital experiences with code & creativity." />
+  <meta name="twitter:image" content="https://www.sadi.free.nf/og-image.png" />
+
+  <title>Shahriyar Mahmoud — Full-Stack Developer & AI Engineer</title>
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90' font-family='monospace' font-weight='900' fill='%2300e5ff'>S</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css?v=3">
+</head>
+
+<body>
+
+  <!-- CUSTOM CURSOR (desktop only) -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- HERO BACKGROUND CANVAS -->
+  <canvas id="hero-canvas"></canvas>
+  <div class="grid-bg"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo"><i class="fa-solid fa-code"></i> SHAHRIYAR</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#skills">SKILLS</a></li>
+      <li><a href="#projects">PROJECTS</a></li>
+      <li><a href="#services">SERVICES</a></li>
+      <li><a href="#experience">EXPERIENCE</a></li>
+      <li><a href="#testimonials">TESTIMONIALS</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="assets/docs/shahriyar_cv.pdf" class="btn-primary cv-btn" download><i class="fa-solid fa-download"></i>
+        CV</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fa-solid fa-circle"></i> AVAILABLE FOR FREELANCE <span>// 2025</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="line1">SHAHRIYAR</span>
+        <span class="line2">MAHMOUD</span>
+      </h1>
+      <p class="hero-tagline">
+        Building <span class="accent">digital experiences</span> with code &amp; creativity
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">VIEW PROJECTS <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn-secondary"><i class="fa-solid fa-paper-plane"></i> HIRE ME</a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+          title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub"><i
+            class="fa-brands fa-github"></i></a>
+        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="X (Twitter)"><i
+            class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+          title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="Upwork">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.804 2.281 5.09 5.083 5.09 2.797 0 5.074-2.286 5.074-5.09v-1.192c.531 1.013 1.184 2.027 1.97 2.92l-1.667 7.847h2.79l1.207-5.687c1.057.673 2.275 1.097 3.628 1.097 2.949 0 5.348-2.41 5.348-5.357 0-2.944-2.4-5.355-5.353-5.355z" />
+          </svg>
+        </a>
+        <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="Fiverr">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M23.004 15.588a.998.998 0 1 0 .002-1.997.998.998 0 0 0-.002 1.997zm-2.404-7.18h-2.665v-.41c0-.665.34-1.078 1.005-1.078h1.66V4.755h-2.075c-2.265 0-3.245 1.49-3.245 3.243v.41h-3.155v-.41c0-.665.34-1.078 1.005-1.078h1.085V4.755h-1.5c-2.265 0-3.245 1.49-3.245 3.243v.41H8.78v2.16h1.69v6.34h2.66v-6.34h3.155v6.34h2.66v-6.34h1.665v-2.16h-1.81zM5.298 9.715h-1.41V7.55h1.41v-.41c0-1.42.594-3.337 3.508-3.337h1.41v2.165H9.226c-.665 0-1.005.413-1.005.917v.66h2.135v8.668H8.221v-6.5H6.298v6.5H3.638v-6.5H2.388v-2.16h2.91z" />
+          </svg>
+        </a>
+        <a href="https://www.freelancer.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+          title="Freelancer.com">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M21.785 13.738l-2.602.378-1.546 1.428 1.674.476zM6.117 21.94l5.061-1.673-2.616-2.461zm6.86-3.633l3.677-.51-1.604-2.108zM18.434 0L7.881 7.515l5.358-.502zm.523 13.612l2.235-1.726-3.953-3.952zm-6.69 3.957l4.355-.604L13.658 13.4zm-1.852-9.176L4.61 14.42l8.523 8.65 2.476-4.563z" />
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span class="scroll-text">SCROLL</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <div class="section-label"><i class="fa-solid fa-terminal"></i> // 01. WHO I AM</div>
+        <h2 class="section-title">ABOUT <span>ME</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar-wrap reveal">
+          <div style="position:relative;">
+            <div class="avatar-hex">
+              <div class="avatar-inner">
+                <img src="assets/images/shahriyar_cyberpunk.png" alt="Shahriyar Mahmoud" class="avatar-img" />
+              </div>
+            </div>
+            <div class="avatar-orbit">
+              <div class="orbit-dot"></div>
+            </div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card reveal">
+              <div class="stat-num">4+</div>
+              <div class="stat-label">Years Coding</div>
+            </div>
+            <div class="stat-card reveal">
+              <div class="stat-num">10+</div>
+              <div class="stat-label">Projects Done</div>
+            </div>
+            <div class="stat-card reveal">
+              <div class="stat-num">2</div>
+              <div class="stat-label">Startups Co-Founded</div>
+            </div>
+            <div class="stat-card reveal">
+              <div class="stat-num">3</div>
+              <div class="stat-label">Awards Won</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text reveal">
+          <h3><i class="fa-solid fa-user-astronaut"></i> FULL-STACK DEVELOPER &amp; ENTREPRENEUR</h3>
+          <p>I'm Md Shahriyar Mahmoud, a Full-Stack Developer from Brahmanbaria, Bangladesh. I specialize in building
+            robust, high-quality web solutions using modern technologies.</p>
+          <p>With a strong foundation in Node.js, PHP, Python, SQL, HTML5, CSS3, and Bootstrap — I bridge the gap
+            between great ideas and real-world digital products. I'm also passionate about AI agent development and
+            exploring the future of intelligent systems.</p>
+          <p>Beyond code, I'm a co-founder of <strong style="color:var(--cyan)">RESHOBD</strong> and <strong
+              style="color:var(--purple)">Science Station</strong> — where I lead technical teams and drive innovation.
+          </p>
+          <div class="about-tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">PHP</span>
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Figma</span>
+            <span class="tag">AI Agents</span>
+            <span class="tag">Leadership</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section id="skills">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <div class="section-label"><i class="fa-solid fa-bolt"></i> // 02. WHAT I DO</div>
+        <h2 class="section-title">MY <span>SKILLS</span></h2>
+        <div class="section-line"></div>
+      </div>
+
+      <!-- Category: Frontend -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon"><i class="fa-solid fa-laptop-code"></i></span>
+          <div>
+            <h3 class="skill-cat-title">Frontend</h3>
+            <p class="skill-cat-desc">User-facing interfaces & responsive builds</p>
+          </div>
+        </div>
+        <div class="skill-logos">
+          <div class="skill-logo-card" style="--delay:0.1s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+            <span>HTML5</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.15s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">
+            <span>CSS3</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.2s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+            <span>JavaScript</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.25s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+            <span>Bootstrap</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.3s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind">
+            <span>Tailwind</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category: Backend -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon"><i class="fa-solid fa-server"></i></span>
+          <div>
+            <h3 class="skill-cat-title">Backend</h3>
+            <p class="skill-cat-desc">Server engines, databases & logic</p>
+          </div>
+        </div>
+        <div class="skill-logos">
+          <div class="skill-logo-card" style="--delay:0.1s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js">
+            <span>Node.js</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.15s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP">
+            <span>PHP</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.2s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python">
+            <span>Python</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.25s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">
+            <span>MySQL</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.3s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C">
+            <span>C</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category: Design -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon"><i class="fa-solid fa-pen-ruler"></i></span>
+          <div>
+            <h3 class="skill-cat-title">Design</h3>
+            <p class="skill-cat-desc">Visual identity, UI/UX & prototyping</p>
+          </div>
+        </div>
+        <div class="skill-logos">
+          <div class="skill-logo-card" style="--delay:0.1s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma">
+            <span>Figma</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.15s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva">
+            <span>Canva</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.2s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" alt="Photoshop">
+            <span>Photoshop</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.25s">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="UI/UX">
+            <span>UI / UX</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category: AI & Tools -->
+      <div class="skill-category reveal">
+        <div class="skill-cat-header">
+          <span class="skill-cat-icon"><i class="fa-solid fa-robot"></i></span>
+          <div>
+            <h3 class="skill-cat-title">AI &amp; Tools</h3>
+            <p class="skill-cat-desc">Agents, automation & version control</p>
+          </div>
+        </div>
+        <div class="skill-logos">
+          <div class="skill-logo-card" style="--delay:0.1s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="AI Agents">
+            <span>AI Agents</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.15s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+            <span>Git</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.2s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub">
+            <span>GitHub</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.25s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code">
+            <span>VS Code</span>
+          </div>
+          <div class="skill-logo-card" style="--delay:0.3s">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" alt="Postman">
+            <span>Postman</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS ==================== -->
+  <section id="projects">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <div class="section-label"><i class="fa-solid fa-folder-open"></i> // 03. WHAT I BUILT</div>
+        <h2 class="section-title">MY <span>PROJECTS</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1: RESHOBD -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-reshobd">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">reshobd.com</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/reshobd/reshobd.com_project_home_pc.png" alt="RESHOBD"
+                class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">HTML5</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span><span
+                class="ptag">PHP</span><span class="ptag">SQL</span>
+            </div>
+            <div class="project-title">RESHOBD PLATFORM</div>
+            <p class="project-desc">Full-stack e-commerce / service platform with User Interface, Admin Dashboard, and
+              Seller Dashboard. Led end-to-end development.</p>
+            <a href="projects/reshobd.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 2: RESHOBD ADMIN -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-reshobd">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">reshobd.com/admin</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/reshobd/reshobd.com_admin_project_home_pc.png" alt="RESHOBD Admin"
+                class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">HTML5</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span><span
+                class="ptag">PHP</span><span class="ptag">SQL</span>
+            </div>
+            <div class="project-title">RESHOBD ADMIN PANEL</div>
+            <p class="project-desc">A comprehensive administrative interface for managing orders, products, and user
+              requests with a streamlined workflow.</p>
+            <a href="projects/reshobd-admin.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 3: RESHOBD ANALYTICS -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-reshobd">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">reshobd.com/analytics</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/reshobd/reshobd.com_project_admin_Resho analitics_home_pc.png"
+                alt="RESHOBD Analytics" class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">CHARTS.JS</span><span class="ptag">CSS</span><span class="ptag">JS</span><span
+                class="ptag">PHP</span><span class="ptag">SQL</span>
+            </div>
+            <div class="project-title">RESHO ANALYTICS</div>
+            <p class="project-desc">A data-driven visualization module for the Resho platform, providing real-time
+              insights into sales performance and user trends.</p>
+            <a href="projects/reshobd-analytics.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 4: Crispy Broasted -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-crispy mobile-mockup">
+            <div class="browser-bar">
+              <div class="browser-url">crispybroasted.com</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/crispy/crispybroasted.com_project_home_mobile.png" alt="Crispy Broasted"
+                class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span><span
+                class="ptag">PHP</span><span class="ptag">SQL</span><span class="ptag">FIREBASE</span><span
+                class="ptag">UI/UX</span><span class="ptag">API</span>
+            </div>
+            <div class="project-title">CRISPY BROASTED</div>
+            <p class="project-desc">A premium food delivery and restaurant management app interface designed for
+              mobile-first experiences with real-time tracking.</p>
+            <a href="projects/crispy-broasted.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 5: CRISPY ADMIN -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-crispy">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">crispybroasted.com/admin</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/crispy/crispybroasted.com_admin_project_home_pc.png" alt="Crispy Admin"
+                class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">CHARTS.JS</span><span class="ptag">CSS</span><span class="ptag">JS</span><span
+                class="ptag">PHP</span><span class="ptag">HTML</span><span class="ptag">UI/UX</span><span
+                class="ptag">API</span>
+            </div>
+            <div class="project-title">CRISPY ADMIN PANEL</div>
+            <p class="project-desc">The central management system for Crispy Broasted, allowing restaurant owners to
+              manage menus and monitor daily operations.</p>
+            <a href="projects/crispy-admin.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 6: CRISPY RIDER APP -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-crispy mobile-mockup">
+            <div class="browser-bar">
+              <div class="browser-url">RIDER APP</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/crispy/crispy_rider_home_phone.png" alt="Crispy Rider"
+                class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">FIREBASE</span><span class="ptag">CSS</span><span class="ptag">JS</span><span
+                class="ptag">PHP</span><span class="ptag">SQL</span><span class="ptag">UI/UX</span><span
+                class="ptag">API</span>
+            </div>
+            <div class="project-title">CRISPY RIDER APP</div>
+            <p class="project-desc">A dedicated mobile application for delivery riders, featuring optimized routing,
+              order management, and real-time navigation.</p>
+            <a href="projects/crispy-rider.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 7: Science Station -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-science">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">sciencestationclub.com</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/science/sciencestation_project_home_pc.png" alt="Science Station"
+                class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span><span
+                class="ptag">SQL</span><span class="ptag">PHP</span><span class="ptag">UI/UX</span><span
+                class="ptag">FIGMA</span>
+            </div>
+            <div class="project-title">SCIENCE STATION</div>
+            <p class="project-desc">Club website for Science Station, a community dedicated to science exploration.
+              Focused on interactive educational content.</p>
+            <a href="projects/science-station.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 8: Login UI -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-ai">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">AUTH SYSTEM</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/ui-ux/login_page_pc.png" alt="Login UI" class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span><span
+                class="ptag">SQL</span><span class="ptag">PHP</span><span class="ptag">API</span><span
+                class="ptag">UI/UX</span><span class="ptag">FIREBASE</span><span class="ptag">FIGMA</span>
+            </div>
+            <div class="project-title">MODERN LOGIN UI</div>
+            <p class="project-desc">A clean and modern authentication interface design, featuring responsive layouts and
+              subtle glassmorphic effects.</p>
+            <a href="projects/login-ui.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 9: AI Agent Lab -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-ai">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">ai-agent-lab.local</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/ai-lab/ai_agent1.png" alt="AI Agent Lab" class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">PYTHON</span><span class="ptag">AI</span><span class="ptag">LLM</span><span
+                class="ptag">API</span>
+            </div>
+            <div class="project-title">AI AGENT LAB</div>
+            <p class="project-desc">Experimental AI agent workflows — building autonomous task runners and retrieval
+              pipelines using Python and LLM APIs.</p>
+            <a href="projects/ai-agent-lab.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Project 10: Personal Portfolio -->
+        <div class="project-card reveal">
+          <div class="project-visual pv-portfolio">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">shahriyar.dev</div>
+            </div>
+            <div class="browser-content">
+              <img src="assets/images/projects/portfolio/personal_protfolio_project_pc.png" alt="Portfolio"
+                class="project-img-scroller">
+              <div class="project-glow"></div>
+              <div class="project-scan"></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">THREE.JS</span><span class="ptag">GSAP</span><span class="ptag">VANILLA JS</span>
+            </div>
+            <div class="project-title">PERSONAL PORTFOLIO</div>
+            <p class="project-desc">The current version of this portfolio, featuring Three.js particle systems and
+              custom scroll-reveal animations.</p>
+            <a href="projects/personal-portfolio.html" class="project-link">CASE STUDY <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section id="services">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <div class="section-label"><i class="fa-solid fa-handshake"></i> // 04. HOW I HELP</div>
+        <h2 class="section-title">SERVICES &amp; <span>SOLUTIONS</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="services-grid">
+
+        <!-- Service 1 -->
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-cubes"></i></div>
+          <h3 class="service-title">FULL-STACK PLATFORM</h3>
+          <div class="service-for">For startups &amp; SMEs</div>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Custom user + admin dashboards</li>
+            <li><i class="fa-solid fa-check"></i> Auth, payments, role-based access</li>
+            <li><i class="fa-solid fa-check"></i> Node.js / PHP backend + SQL</li>
+            <li><i class="fa-solid fa-check"></i> Deployment + 30-day support</li>
+          </ul>
+          <div class="service-price"><i class="fa-solid fa-tag"></i> From <strong>$1,500</strong></div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+          <h3 class="service-title">AI AGENT INTEGRATION</h3>
+          <div class="service-for">For SaaS &amp; product teams</div>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> LLM-powered chatbots &amp; assistants</li>
+            <li><i class="fa-solid fa-check"></i> Workflow automation agents</li>
+            <li><i class="fa-solid fa-check"></i> RAG / retrieval pipelines</li>
+            <li><i class="fa-solid fa-check"></i> Plug into existing apps</li>
+          </ul>
+          <div class="service-price"><i class="fa-solid fa-tag"></i> From <strong>$800</strong></div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3 class="service-title">LANDING PAGE BUILD</h3>
+          <div class="service-for">For founders &amp; freelancers</div>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Pixel-perfect from your design</li>
+            <li><i class="fa-solid fa-check"></i> Lighthouse 95+ performance</li>
+            <li><i class="fa-solid fa-check"></i> Animations &amp; interactions</li>
+            <li><i class="fa-solid fa-check"></i> Delivered in 7 days</li>
+          </ul>
+          <div class="service-price"><i class="fa-solid fa-tag"></i> From <strong>$400</strong></div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3 class="service-title">UI / UX + FRONTEND</h3>
+          <div class="service-for">For non-design teams</div>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Figma design from scratch</li>
+            <li><i class="fa-solid fa-check"></i> Responsive HTML/CSS build</li>
+            <li><i class="fa-solid fa-check"></i> Design system + components</li>
+            <li><i class="fa-solid fa-check"></i> Iterate until it ships</li>
+          </ul>
+          <div class="service-price"><i class="fa-solid fa-tag"></i> From <strong>$600</strong></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE ==================== -->
+  <section id="experience">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <div class="section-label"><i class="fa-solid fa-route"></i> // 05. MY JOURNEY</div>
+        <h2 class="section-title">WORK <span>EXPERIENCE</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-date"><i class="fa-solid fa-calendar"></i> 2025 — PRESENT</div>
+          <div class="tl-role">CO-FOUNDER &amp; LEAD DEVELOPER</div>
+          <div class="tl-company"><i class="fa-solid fa-building"></i> RESHOBD.COM</div>
+          <div class="tl-desc">Led end-to-end development of the platform — designing and building User Interfaces,
+            Admin Dashboard, and Seller Dashboard. Managed and mentored the technical team, making key architectural and
+            product decisions.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot" style="background:var(--purple); box-shadow: 0 0 20px rgba(123,47,255,0.4);"></div>
+          <div class="tl-date"><i class="fa-solid fa-calendar"></i> 2023 — PRESENT</div>
+          <div class="tl-role">CO-FOUNDER &amp; TECH LEAD</div>
+          <div class="tl-company"><i class="fa-solid fa-building"></i> SCIENCE STATION</div>
+          <div class="tl-desc">Led the development of the club's website and coordinated the tech team. Helped grow a
+            community of science enthusiasts through digital platforms and tech-driven events.</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot" style="background:var(--pink); box-shadow: 0 0 20px rgba(255,45,120,0.4);"></div>
+          <div class="tl-date"><i class="fa-solid fa-calendar"></i> 2021 — PRESENT</div>
+          <div class="tl-role">SELF-DIRECTED LEARNER</div>
+          <div class="tl-company"><i class="fa-solid fa-graduation-cap"></i> 10 MINUTE SCHOOL + OPEN RESOURCES</div>
+          <div class="tl-desc">Completed structured courses in Web Design &amp; Graphic Design. Self-taught in HTML,
+            CSS, PHP, JS, Node.js, Python, and Figma through free resources, books, and hands-on projects.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACHIEVEMENTS ==================== -->
+  <section id="achievements">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <div class="section-label"><i class="fa-solid fa-medal"></i> // 06. MILESTONES</div>
+        <h2 class="section-title">LEADERSHIP &amp; <span>RECOGNITION</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="achievements-grid">
+
+        <div class="ach-card reveal">
+          <div class="ach-year">2022</div>
+          <div class="ach-icon"><i class="fa-solid fa-trophy"></i></div>
+          <div class="ach-title">PRESIDENT SCOUTS AWARD</div>
+          <div class="ach-desc">Awarded for outstanding leadership, skill, and commitment to community service — one of
+            the highest honors in scouting.</div>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-year">2017</div>
+          <div class="ach-icon"><i class="fa-solid fa-star"></i></div>
+          <div class="ach-title">SHAPLA CUB AWARD</div>
+          <div class="ach-desc">Recognized for exceptional skills, teamwork, and dedication to community service and
+            development at an early age.</div>
+        </div>
+
+        <div class="ach-card reveal">
+          <div class="ach-year">2023</div>
+          <div class="ach-icon"><i class="fa-solid fa-award"></i></div>
+          <div class="ach-title">CD AWARD</div>
+          <div class="ach-desc">Honored for exceptional contributions, leadership, and commitment to community
+            development and personal excellence.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EDUCATION ==================== -->
+  <section id="education">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <div class="section-label"><i class="fa-solid fa-book"></i> // 07. MY STUDIES</div>
+        <h2 class="section-title">EDUC<span>ATION</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="edu-grid">
+
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="edu-year">2023 — 2025</div>
+          <div class="edu-degree">HIGHER SECONDARY CERTIFICATE</div>
+          <div class="edu-school">Abdul Kadir Mollah City College</div>
+          <div class="edu-gpa">5.00 <span style="font-size:0.9rem; color:var(--text-dim)">/ 5.00</span></div>
+          <div class="edu-gpa-label">GPA · SCIENCE</div>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+          <div class="edu-year">COMPLETED 2020</div>
+          <div class="edu-degree">SECONDARY SCHOOL CERTIFICATE</div>
+          <div class="edu-school">Bangladesh Gas Fields School &amp; College</div>
+          <div class="edu-gpa">5.00 <span style="font-size:0.9rem; color:var(--text-dim)">/ 5.00</span></div>
+          <div class="edu-gpa-label">GPA · SCIENCE</div>
+        </div>
+
+        <div class="edu-card reveal">
+          <div class="edu-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <div class="edu-year">2021 — PRESENT</div>
+          <div class="edu-degree">WEB DESIGN &amp; GRAPHIC DESIGN</div>
+          <div class="edu-school">10 Minute School + Self-Directed Learning</div>
+          <div class="edu-gpa" style="color:var(--purple)">∞</div>
+          <div class="edu-gpa-label">CONTINUOUS LEARNER</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section id="testimonials">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <div class="section-label"><i class="fa-solid fa-comments"></i> // 08. KIND WORDS</div>
+        <h2 class="section-title">CLIENT <span>TESTIMONIALS</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <!-- Swiper Container -->
+      <div class="swiper testimonials-swiper reveal">
+        <div class="swiper-wrapper">
+
+          <!-- Slide 1: RESHOBD -->
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-right quote-mark"></i>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Shahriyar delivered a complex platform faster than expected. His team
+                leadership
+                and full-stack skills are top-tier."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><img src="assets/images/projects/reshobd/resho_logo.png" alt="Resho Logo">
+                </div>
+                <div>
+                  <div class="author-name">RESHOBD</div>
+                  <div class="author-role">// CO-FOUNDER</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2: CRISPY BROASTED -->
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-right quote-mark"></i>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">"The mobile app UI is stunning. The architecture handled our user base
+                flawlessly
+                from day one."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><img src="assets/images/projects/crispy/crispy_broasted_logo.png"
+                    alt="Crispy Logo"></div>
+                <div>
+                  <div class="author-name">CRISPY BROASTED</div>
+                  <div class="author-role">// PROJECT LEAD</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3: CRISPY RIDER -->
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-right quote-mark"></i>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">"The Rider App logistics and real-time tracking work perfectly. It has
+                streamlined our delivery operations significantly."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><img src="assets/images/projects/crispy/crispy_rider_logo.png"
+                    alt="Crispy Rider Logo"></div>
+                <div>
+                  <div class="author-name">CRISPY RIDER</div>
+                  <div class="author-role">// LOGISTICS SYSTEM</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 4: SCIENCE STATION -->
+          <div class="swiper-slide">
+            <div class="testimonial-card">
+              <i class="fa-solid fa-quote-right quote-mark"></i>
+              <div class="stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Highly professional and detail-oriented. The Science Station portal perfectly
+                captures our vision for the community."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><img src="assets/images/projects/science/science_station_logo.png"
+                    alt="Science Station Logo">
+                </div>
+                <div>
+                  <div class="author-name">SCIENCE STATION</div>
+                  <div class="author-role">// CO-FOUNDER</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <!-- Add Pagination -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact">
+    <div class="section-wrap">
+      <div class="section-header reveal">
+        <div class="section-label"><i class="fa-solid fa-paper-plane"></i> // 09. SAY HELLO</div>
+        <h2 class="section-title">GET IN <span>TOUCH</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+
+        <div class="contact-info reveal">
+          <h3><i class="fa-solid fa-satellite-dish"></i> LET'S BUILD SOMETHING</h3>
+          <p>Have a project in mind? Looking to collaborate or just want to say hi? My inbox is always open — I'll get
+            back to you within 24 hours.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <span class="ci-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <div>
+                <div class="ci-label">LOCATION</div>
+                <div class="ci-value">Brahmanbaria Sadar, Bangladesh</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon"><i class="fa-solid fa-envelope"></i></span>
+              <div>
+                <div class="ci-label">EMAIL</div>
+                <div class="ci-value">shahriyar@reshobd.com</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon"><i class="fa-solid fa-phone"></i></span>
+              <div>
+                <div class="ci-label">PHONE</div>
+                <div class="ci-value">+880 1604-337358</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="ci-icon"><i class="fa-solid fa-globe"></i></span>
+              <div>
+                <div class="ci-label">WEBSITE</div>
+                <div class="ci-value">www.sadi.free.nf</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>YOUR NAME</label>
+                <input type="text" name="name" placeholder="John Doe" required />
+              </div>
+              <div class="form-group">
+                <label>EMAIL ADDRESS</label>
+                <input type="email" name="email" placeholder="john@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>SUBJECT</label>
+              <input type="text" name="subject" placeholder="Project Collaboration" required />
+            </div>
+            <div class="form-group">
+              <label>YOUR MESSAGE</label>
+              <textarea name="message" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">SEND MESSAGE <i class="fa-solid fa-paper-plane"></i></button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="footer-logo">SHAHRIYAR.DEV</div>
+    <div class="footer-socials">
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+        title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub"><i
+          class="fa-brands fa-github"></i></a>
+      <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="X (Twitter)"><i
+          class="fa-brands fa-x-twitter"></i></a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+        title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="Upwork">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.804 2.281 5.09 5.083 5.09 2.797 0 5.074-2.286 5.074-5.09v-1.192c.531 1.013 1.184 2.027 1.97 2.92l-1.667 7.847h2.79l1.207-5.687c1.057.673 2.275 1.097 3.628 1.097 2.949 0 5.348-2.41 5.348-5.357 0-2.944-2.4-5.355-5.353-5.355z" />
+        </svg>
+      </a>
+      <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer" class="social-link" title="Fiverr">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M23.004 15.588a.998.998 0 1 0 .002-1.997.998.998 0 0 0-.002 1.997zm-2.404-7.18h-2.665v-.41c0-.665.34-1.078 1.005-1.078h1.66V4.755h-2.075c-2.265 0-3.245 1.49-3.245 3.243v.41h-3.155v-.41c0-.665.34-1.078 1.005-1.078h1.085V4.755h-1.5c-2.265 0-3.245 1.49-3.245 3.243v.41H8.78v2.16h1.69v6.34h2.66v-6.34h3.155v6.34h2.66v-6.34h1.665v-2.16h-1.81zM5.298 9.715h-1.41V7.55h1.41v-.41c0-1.42.594-3.337 3.508-3.337h1.41v2.165H9.226c-.665 0-1.005.413-1.005.917v.66h2.135v8.668H8.221v-6.5H6.298v6.5H3.638v-6.5H2.388v-2.16h2.91z" />
+        </svg>
+      </a>
+      <a href="https://www.freelancer.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+        title="Freelancer.com">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path
+            d="M21.785 13.738l-2.602.378-1.546 1.428 1.674.476zM6.117 21.94l5.061-1.673-2.616-2.461zm6.86-3.633l3.677-.51-1.604-2.108zM18.434 0L7.881 7.515l5.358-.502zm.523 13.612l2.235-1.726-3.953-3.952zm-6.69 3.957l4.355-.604L13.658 13.4zm-1.852-9.176L4.61 14.42l8.523 8.65 2.476-4.563z" />
+        </svg>
+      </a>
+      <a href="mailto:shahriyar@reshobd.com" class="social-link" title="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <div class="footer-text">
+      Designed &amp; built with <i class="fa-solid fa-heart"></i> by Md Shahriyar Mahmoud &nbsp;·&nbsp; &copy; 2025
+    </div>
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Main JavaScript -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

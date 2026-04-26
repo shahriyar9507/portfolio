@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RESHOBD Platform — Case Study | Shahriyar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="details.css">
+</head>
+<body>
+
+  <!-- Lightbox Overlay -->
+  <div class="lightbox-overlay" id="lightboxOverlay">
+    <button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button>
+    <img id="lightboxImg" src="" alt="Lightbox">
+  </div>
+
+  <nav class="project-nav">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; width: 100%; align-items: center;">
+        <a href="../index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> BACK TO HOME</a>
+        <div class="nav-logo">SHAHRIYAR.DEV</div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="project-hero container">
+      <div class="reveal">
+        <div class="project-label">// CASE STUDY</div>
+        <h1 class="project-title">RESHOBD PLATFORM</h1>
+        <p class="project-description" style="max-width: 700px; margin: 0 auto;">
+          A massive multi-vendor e-commerce ecosystem — not just a shop, but a complete business infrastructure including a consumer marketplace, seller portal, and administrative command center.
+        </p>
+      </div>
+    </section>
+
+    <!-- FEATURES + SIDEBAR -->
+    <section class="container" style="margin-top: 60px;">
+      <div class="info-grid">
+        <div class="info-main reveal">
+          <h3>CORE INFRASTRUCTURE</h3>
+          <div class="features-grid">
+            <div class="feature-card">
+              <i class="fa-solid fa-shop"></i>
+              <h4>Multi-Vendor System</h4>
+              <p>Independent dashboards for sellers to manage inventory, sales reports, and customer interactions autonomously.</p>
+            </div>
+            <div class="feature-card">
+              <i class="fa-solid fa-shield-halved"></i>
+              <h4>Secure Gateway</h4>
+              <p>Custom-built transaction layer supporting local MFS (bKash, Nagad) and international payment gateways.</p>
+            </div>
+            <div class="feature-card">
+              <i class="fa-solid fa-bolt"></i>
+              <h4>Fast Search</h4>
+              <p>Elasticsearch-inspired filtering system that handles thousands of products with sub-second response times.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-sidebar reveal">
+          <div class="sidebar-box">
+            <h3>PERFORMANCE</h3>
+            <div class="stats-grid">
+              <div class="stat-item">
+                <div class="stat-info"><span>SCALABILITY</span><span>95%</span></div>
+                <div class="stat-bar-bg"><div class="stat-bar-fill" style="--percent: 95%"></div></div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-info"><span>SECURITY</span><span>98%</span></div>
+                <div class="stat-bar-bg"><div class="stat-bar-fill" style="--percent: 98%"></div></div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-info"><span>UX SCORE</span><span>90%</span></div>
+                <div class="stat-bar-bg"><div class="stat-bar-fill" style="--percent: 90%"></div></div>
+              </div>
+            </div>
+            <div style="margin-top: 24px;">
+              <div class="meta-item">
+                <div class="meta-label">TECHNOLOGIES</div>
+                <div class="tech-tags">
+                  <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">PHP</span><span class="tech-tag">MySQL</span><span class="tech-tag">Node.js</span>
+                </div>
+              </div>
+              <a href="https://www.reshobd.com" target="_blank" class="live-link">VISIT LIVE SITE <i class="fa-solid fa-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE DIAGRAM -->
+    <section class="container arch-section">
+      <div class="reveal">
+        <h3 class="arch-title">SYSTEM ARCHITECTURE</h3>
+        <div class="arch-diagram">
+          <div class="arch-node">
+            <i class="fa-solid fa-user"></i>
+            <div class="node-name">CUSTOMER</div>
+            <div class="node-label">FRONTEND</div>
+          </div>
+          <div class="arch-connector"><i class="fa-solid fa-arrows-left-right"></i></div>
+          <div class="arch-node">
+            <i class="fa-solid fa-server"></i>
+            <div class="node-name">API SERVER</div>
+            <div class="node-label">PHP / NODE</div>
+          </div>
+          <div class="arch-connector"><i class="fa-solid fa-arrows-left-right"></i></div>
+          <div class="arch-node">
+            <i class="fa-solid fa-database"></i>
+            <div class="node-name">DATABASE</div>
+            <div class="node-label">MYSQL</div>
+          </div>
+          <div class="arch-connector"><i class="fa-solid fa-arrows-left-right"></i></div>
+          <div class="arch-node">
+            <i class="fa-solid fa-chart-pie"></i>
+            <div class="node-name">ANALYTICS</div>
+            <div class="node-label">CHARTS.JS</div>
+          </div>
+          <div class="arch-connector"><i class="fa-solid fa-arrows-left-right"></i></div>
+          <div class="arch-node">
+            <i class="fa-solid fa-user-shield"></i>
+            <div class="node-name">ADMIN</div>
+            <div class="node-label">DASHBOARD</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USER FLOW -->
+    <section class="container flow-section">
+      <div class="reveal">
+        <h3 class="showcase-title">ORDER LIFECYCLE</h3>
+        <div class="flow-steps">
+          <div class="flow-step">
+            <div class="flow-card"><i class="fa-solid fa-magnifying-glass"></i><span>BROWSE</span></div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-card"><i class="fa-solid fa-cart-shopping"></i><span>ADD TO CART</span></div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-card"><i class="fa-solid fa-credit-card"></i><span>CHECKOUT</span></div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-card"><i class="fa-solid fa-truck-fast"></i><span>DELIVERY</span></div>
+            <div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+          </div>
+          <div class="flow-step">
+            <div class="flow-card"><i class="fa-solid fa-star"></i><span>REVIEW</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE VIEWER -->
+    <section class="project-showcase container">
+      <div class="reveal">
+        <h3 class="showcase-title">INTERACTIVE PREVIEW</h3>
+        <p style="text-align: center; color: var(--text-dim); margin-bottom: 30px;">Scroll within the browser window below or drag to explore the full page design.</p>
+        <div class="viewer-container">
+          <div class="viewer-header">
+            <div class="viewer-controls">
+              <div class="v-dot red"></div><div class="v-dot yellow"></div><div class="v-dot green"></div>
+            </div>
+            <div class="viewer-url">reshobd.com</div>
+            <div style="width: 50px;"></div>
+          </div>
+          <div class="viewer-content">
+            <img src="../assets/images/projects/reshobd/reshobd.com_project_home_pc.png" alt="RESHOBD Full Screenshot" class="big-img">
+          </div>
+        </div>
+      </div>
+
+      <!-- GALLERY -->
+      <div class="reveal" style="margin-top: 60px;">
+        <h3 class="showcase-title">PROJECT GALLERY</h3>
+        <p style="text-align: center; color: var(--text-dim); margin-bottom: 20px;">Click any image to view full-screen. Use arrow keys to navigate.</p>
+        <div class="gallery-grid">
+          <div class="gallery-item"><img src="../assets/images/projects/reshobd/reshobd.com_project_home_pc.png" alt="Homepage Desktop"></div>
+          <div class="gallery-item"><img src="../assets/images/projects/reshobd/reshobd.com_project_home_mobile.png" alt="Homepage Mobile"></div>
+          <div class="gallery-item"><img src="../assets/images/projects/reshobd/reshobd.com_admin_project_home_pc.png" alt="Admin Dashboard"></div>
+          <div class="gallery-item"><img src="../assets/images/projects/reshobd/reshobd.com_project_admin_Resho analitics_home_pc.png" alt="Analytics"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="project-footer container">
+    <p style="color: var(--text-dim); font-size: 0.9rem;">&copy; 2025 Shahriyar Mahmoud. All rights reserved.</p>
+    <div class="footer-nav">
+      <a href="reshobd-admin.html" class="footer-nav-link">NEXT: ADMIN PANEL <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </footer>
+
+  <script src="details.js"></script>
+</body>
+</html>
+

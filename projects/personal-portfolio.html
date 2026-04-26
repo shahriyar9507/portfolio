@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio — Case Study | Shahriyar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="details.css">
+</head>
+<body>
+  <div class="lightbox-overlay" id="lightboxOverlay"><button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button><button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button><button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button><img id="lightboxImg" src="" alt="Lightbox"></div>
+
+  <nav class="project-nav"><div class="container"><div style="display:flex;justify-content:space-between;width:100%;align-items:center;"><a href="../index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> BACK TO HOME</a><div class="nav-logo">SHAHRIYAR.DEV</div></div></div></nav>
+
+  <main>
+    <section class="project-hero container"><div class="reveal">
+      <div class="project-label">// CREATIVE ENGINEERING</div>
+      <h1 class="project-title">PERSONAL PORTFOLIO</h1>
+      <p class="project-description" style="max-width:700px;margin:0 auto;">A showcase of technical proficiency in modern web development — blending 3D graphics, smooth animations, and glassmorphic design into a memorable digital experience.</p>
+    </div></section>
+
+    <section class="container" style="margin-top:60px;"><div class="info-grid">
+      <div class="info-main reveal">
+        <h3>CREATIVE TECH</h3>
+        <div class="features-grid">
+          <div class="feature-card"><i class="fa-solid fa-cube"></i><h4>3D Graphics</h4><p>Three.js particle systems and interactive background environments for an immersive hero section.</p></div>
+          <div class="feature-card"><i class="fa-solid fa-wand-magic-sparkles"></i><h4>Micro-Animations</h4><p>GSAP-powered transitions and Intersection Observer reveals for purposeful motion design.</p></div>
+          <div class="feature-card"><i class="fa-solid fa-palette"></i><h4>Glassmorphism</h4><p>A refined design system built on translucent layers, neon glows, and high-contrast typography.</p></div>
+        </div>
+      </div>
+      <div class="info-sidebar reveal"><div class="sidebar-box">
+        <h3>ENGAGEMENT</h3>
+        <div class="stats-grid">
+          <div class="stat-item"><div class="stat-info"><span>VISUAL</span><span>98%</span></div><div class="stat-bar-bg"><div class="stat-bar-fill" style="--percent:98%"></div></div></div>
+          <div class="stat-item"><div class="stat-info"><span>INTERACTION</span><span>92%</span></div><div class="stat-bar-bg"><div class="stat-bar-fill" style="--percent:92%"></div></div></div>
+          <div class="stat-item"><div class="stat-info"><span>PERFORMANCE</span><span>95%</span></div><div class="stat-bar-bg"><div class="stat-bar-fill" style="--percent:95%"></div></div></div>
+        </div>
+        <div style="margin-top:24px;">
+          <div class="meta-item"><div class="meta-label">TECHNOLOGIES</div><div class="tech-tags">
+            <span class="tech-tag">Three.js</span><span class="tech-tag">GSAP</span><span class="tech-tag">Vanilla JS</span><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span>
+          </div></div>
+          <a href="../index.html" class="live-link">VISIT PORTFOLIO <i class="fa-solid fa-rotate"></i></a>
+        </div>
+      </div></div>
+    </div></section>
+
+    <section class="container arch-section"><div class="reveal">
+      <h3 class="arch-title">TECH STACK</h3>
+      <div class="arch-diagram">
+        <div class="arch-node"><i class="fa-solid fa-cube"></i><div class="node-name">THREE.JS</div><div class="node-label">3D ENGINE</div></div>
+        <div class="arch-connector"><i class="fa-solid fa-plus"></i></div>
+        <div class="arch-node"><i class="fa-solid fa-wand-magic-sparkles"></i><div class="node-name">GSAP</div><div class="node-label">ANIMATION</div></div>
+        <div class="arch-connector"><i class="fa-solid fa-plus"></i></div>
+        <div class="arch-node"><i class="fa-brands fa-css3-alt"></i><div class="node-name">CSS3</div><div class="node-label">GLASSMORPHISM</div></div>
+        <div class="arch-connector"><i class="fa-solid fa-plus"></i></div>
+        <div class="arch-node"><i class="fa-brands fa-js"></i><div class="node-name">VANILLA JS</div><div class="node-label">LOGIC</div></div>
+      </div>
+    </div></section>
+
+    <section class="project-showcase container"><div class="reveal">
+      <h3 class="showcase-title">PORTFOLIO LANDING</h3>
+      <div class="viewer-container">
+        <div class="viewer-header"><div class="viewer-controls"><div class="v-dot red"></div><div class="v-dot yellow"></div><div class="v-dot green"></div></div><div class="viewer-url">shahriyar.dev</div><div style="width:50px;"></div></div>
+        <div class="viewer-content"><img src="../assets/images/projects/portfolio/personal_protfolio_project_pc.png" alt="Portfolio" class="big-img"></div>
+      </div>
+    </div>
+    <div class="reveal" style="margin-top:60px;"><h3 class="showcase-title">SCREENSHOTS</h3>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="../assets/images/projects/portfolio/personal_protfolio_project_pc.png" alt="Portfolio"></div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer class="project-footer container"><p style="color:var(--text-dim);font-size:0.9rem;">&copy; 2025 Shahriyar Mahmoud</p><div class="footer-nav"><a href="ai-agent-lab.html" class="footer-nav-link"><i class="fa-solid fa-arrow-left"></i> PREV</a><a href="login-ui.html" class="footer-nav-link">NEXT <i class="fa-solid fa-arrow-right"></i></a></div></footer>
+  <script src="details.js"></script>
+</body>
+</html>
+

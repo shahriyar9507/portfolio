@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Agent Lab — Case Study | Shahriyar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="details.css">
+</head>
+<body>
+  <div class="lightbox-overlay" id="lightboxOverlay"><button class="lightbox-close" id="lightboxClose"><i class="fa-solid fa-xmark"></i></button><button class="lightbox-nav lightbox-prev" id="lightboxPrev"><i class="fa-solid fa-chevron-left"></i></button><button class="lightbox-nav lightbox-next" id="lightboxNext"><i class="fa-solid fa-chevron-right"></i></button><img id="lightboxImg" src="" alt="Lightbox"></div>
+
+  <nav class="project-nav"><div class="container"><div style="display:flex;justify-content:space-between;width:100%;align-items:center;"><a href="../index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> BACK TO HOME</a><div class="nav-logo">SHAHRIYAR.DEV</div></div></div></nav>
+
+  <main>
+    <section class="project-hero container"><div class="reveal">
+      <div class="project-label">// ARTIFICIAL INTELLIGENCE</div>
+      <h1 class="project-title">AI AGENT LAB</h1>
+      <p class="project-description" style="max-width:700px;margin:0 auto;">A research-driven environment for developing autonomous digital entities — agents capable of complex reasoning, tool usage, and self-correction using state-of-the-art LLMs.</p>
+    </div></section>
+
+    <section class="container" style="margin-top:60px;"><div class="info-grid">
+      <div class="info-main reveal">
+        <h3>RESEARCH FRONTIERS</h3>
+        <div class="features-grid">
+          <div class="feature-card"><i class="fa-solid fa-microchip"></i><h4>Agentic Reasoning</h4><p>ReAct and Plan-and-Execute patterns allowing agents to "think" before acting on complex multi-step tasks.</p></div>
+          <div class="feature-card"><i class="fa-solid fa-database"></i><h4>RAG Architectures</h4><p>Advanced Retrieval-Augmented Generation with vector databases for context-aware, factual AI responses.</p></div>
+          <div class="feature-card"><i class="fa-solid fa-code-fork"></i><h4>Tool Orchestration</h4><p>Systems enabling AI agents to interact with APIs, search engines, and code environments securely.</p></div>
+        </div>
+      </div>
+      <div class="info-sidebar reveal"><div class="sidebar-box">
+        <h3>AGENT STATS</h3>
+        <div class="stats-grid">
+          <div class="stat-item"><div class="stat-info"><span>REASONING</span><span>92%</span></div><div class="stat-bar-bg"><div class="stat-bar-fill" style="--percent:92%"></div></div></div>
+          <div class="stat-item"><div class="stat-info"><span>ACCURACY</span><span>96%</span></div><div class="stat-bar-bg"><div class="stat-bar-fill" style="--percent:96%"></div></div></div>
+          <div class="stat-item"><div class="stat-info"><span>LATENCY</span><span>85%</span></div><div class="stat-bar-bg"><div class="stat-bar-fill" style="--percent:85%"></div></div></div>
+        </div>
+        <div style="margin-top:24px;">
+          <div class="meta-item"><div class="meta-label">TECHNOLOGIES</div><div class="tech-tags">
+            <span class="tech-tag">Python</span><span class="tech-tag">LangChain</span><span class="tech-tag">OpenAI</span><span class="tech-tag">ChromaDB</span><span class="tech-tag">PyTorch</span>
+          </div></div>
+          <a href="#" class="live-link">GITHUB REPO <i class="fa-brands fa-github"></i></a>
+        </div>
+      </div></div>
+    </div></section>
+
+    <section class="container arch-section"><div class="reveal">
+      <h3 class="arch-title">AGENT ARCHITECTURE</h3>
+      <div class="arch-diagram">
+        <div class="arch-node"><i class="fa-solid fa-keyboard"></i><div class="node-name">USER PROMPT</div><div class="node-label">INPUT</div></div>
+        <div class="arch-connector"><i class="fa-solid fa-arrows-left-right"></i></div>
+        <div class="arch-node"><i class="fa-solid fa-brain"></i><div class="node-name">LLM CORE</div><div class="node-label">GPT / CLAUDE</div></div>
+        <div class="arch-connector"><i class="fa-solid fa-arrows-left-right"></i></div>
+        <div class="arch-node"><i class="fa-solid fa-screwdriver-wrench"></i><div class="node-name">TOOL CHAIN</div><div class="node-label">APIs / CODE</div></div>
+        <div class="arch-connector"><i class="fa-solid fa-arrows-left-right"></i></div>
+        <div class="arch-node"><i class="fa-solid fa-database"></i><div class="node-name">VECTOR DB</div><div class="node-label">CHROMA</div></div>
+      </div>
+    </div></section>
+
+    <section class="container flow-section"><div class="reveal">
+      <h3 class="showcase-title">AGENT REASONING LOOP</h3>
+      <div class="flow-steps">
+        <div class="flow-step"><div class="flow-card"><i class="fa-solid fa-lightbulb"></i><span>THINK</span></div><div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div></div>
+        <div class="flow-step"><div class="flow-card"><i class="fa-solid fa-hammer"></i><span>ACT</span></div><div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div></div>
+        <div class="flow-step"><div class="flow-card"><i class="fa-solid fa-eye"></i><span>OBSERVE</span></div><div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div></div>
+        <div class="flow-step"><div class="flow-card"><i class="fa-solid fa-rotate"></i><span>REFINE</span></div><div class="flow-arrow"><i class="fa-solid fa-chevron-right"></i></div></div>
+        <div class="flow-step"><div class="flow-card"><i class="fa-solid fa-check-double"></i><span>RESPOND</span></div></div>
+      </div>
+    </div></section>
+
+    <section class="project-showcase container"><div class="reveal">
+      <h3 class="showcase-title">AGENT CONSOLE</h3>
+      <div class="viewer-container">
+        <div class="viewer-header"><div class="viewer-controls"><div class="v-dot red"></div><div class="v-dot yellow"></div><div class="v-dot green"></div></div><div class="viewer-url">agent-lab.local</div><div style="width:50px;"></div></div>
+        <div class="viewer-content"><img src="../assets/images/projects/ai-lab/ai_agent1.png" alt="AI Agent Lab" class="big-img"></div>
+      </div>
+    </div>
+    <div class="reveal" style="margin-top:60px;"><h3 class="showcase-title">SCREENSHOTS</h3>
+      <div class="gallery-grid">
+        <div class="gallery-item"><img src="../assets/images/projects/ai-lab/ai_agent1.png" alt="Agent Lab"></div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer class="project-footer container"><p style="color:var(--text-dim);font-size:0.9rem;">&copy; 2025 Shahriyar Mahmoud</p><div class="footer-nav"><a href="science-station.html" class="footer-nav-link"><i class="fa-solid fa-arrow-left"></i> PREV</a><a href="personal-portfolio.html" class="footer-nav-link">NEXT <i class="fa-solid fa-arrow-right"></i></a></div></footer>
+  <script src="details.js"></script>
+</body>
+</html>
+
