@@ -146,53 +146,84 @@ tlItems.forEach(el => tlObs.observe(el));
   }, 600);
 })();
 
-// ========== CONTACT FORM (Formspree with mailto fallback) ==========
+// ========== INTL TEL INPUT INITIALIZATION ==========
+const phoneInputField = document.querySelector("#phoneInput");
+let iti = null;
+if (phoneInputField) {
+  iti = window.intlTelInput(phoneInputField, {
+    initialCountry: "bd", // Default to Bangladesh
+    showSelectedDialCode: true,
+    utilsScript: "https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.4/build/js/utils.js",
+  });
+}
+
+// ========== CONTACT FORM (Telegram API + WhatsApp Optional) ==========
 const form = document.getElementById('contactForm');
 const status = document.getElementById('formStatus');
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  const btn = form.querySelector('.btn-submit');
-  btn.textContent = 'SENDING...';
-  btn.disabled = true;
+if (form) {
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const btn = form.querySelector('.btn-submit');
+    const originalText = btn.innerHTML;
+    btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> SENDING...';
+    btn.disabled = true;
 
-  // Replace YOUR_FORMSPREE_ID with your actual Formspree endpoint.
-  // Get one free at https://formspree.io
-  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORMSPREE_ID';
-  const FALLBACK_EMAIL = 'shahriyar@reshobd.com';
-
-  if (FORMSPREE_ENDPOINT.includes('YOUR_FORMSPREE_ID')) {
     const data = new FormData(form);
-    const subject = encodeURIComponent(data.get('subject') || 'Portfolio inquiry');
-    const body = encodeURIComponent(
-      `Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`
-    );
-    window.location.href = `mailto:${FALLBACK_EMAIL}?subject=${subject}&body=${body}`;
-    status.textContent = '✓ OPENING YOUR EMAIL APP — JUST HIT SEND.';
-    status.className = 'form-status success';
-    btn.innerHTML = 'SEND MESSAGE <i class="fa-solid fa-paper-plane"></i>';
-    btn.disabled = false;
-    return;
-  }
+    const name = data.get('name');
+    const email = data.get('email');
+    const subject = data.get('subject');
+    const message = data.get('message');
+    
+    // Extract formatted phone number from intl-tel-input
+    const fullPhone = iti ? iti.getNumber() : data.get('phone');
 
-  try {
-    const data = new FormData(form);
-    const res = await fetch(FORMSPREE_ENDPOINT, {
-      method: 'POST',
-      body: data,
-      headers: { 'Accept': 'application/json' }
-    });
-    if (res.ok) {
-      status.textContent = '✓ MESSAGE SENT! I\'LL BE IN TOUCH SOON.';
-      status.className = 'form-status success';
-      form.reset();
-    } else { throw new Error(); }
-  } catch {
-    status.textContent = '✕ SOMETHING WENT WRONG. EMAIL ME DIRECTLY: ' + FALLBACK_EMAIL;
-    status.className = 'form-status error';
-  }
-  btn.innerHTML = 'SEND MESSAGE <i class="fa-solid fa-paper-plane"></i>';
-  btn.disabled = false;
-});
+    // Telegram API Config
+    const BOT_TOKEN = '8608656933:AAEbh09HAg7DeL-L2kXDo9qPIwng69Yk1vo';
+    const CHAT_ID = '6486407613';
+    const telegramMessage = `🚀 *New Portfolio Contact*\n\n👤 *Name:* ${name}\n📧 *Email:* ${email}\n📱 *Phone:* ${fullPhone}\n📌 *Subject:* ${subject}\n\n💬 *Message:*\n${message}`;
+    
+    const telegramUrl = `https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`;
+
+    try {
+      const response = await fetch(telegramUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          chat_id: CHAT_ID,
+          text: telegramMessage,
+          parse_mode: 'Markdown'
+        })
+      });
+
+      if (response.ok) {
+        // Form submitted successfully to Telegram
+        form.reset();
+        
+        // Show success and optional WhatsApp button
+        const whatsappPhone = '8801604337358';
+        const waMessage = encodeURIComponent(`Hi Shahriyar, I just sent you a message from your portfolio regarding: ${subject}`);
+        const waUrl = `https://wa.me/${whatsappPhone}?text=${waMessage}`;
+        
+        status.innerHTML = `
+          <div style="margin-bottom:15px; color:var(--green);"><i class="fa-solid fa-circle-check"></i> Message sent successfully!</div>
+          <a href="${waUrl}" target="_blank" style="display:inline-flex; align-items:center; justify-content:center; gap:10px; background:#25D366; color:#000; padding:12px 24px; border-radius:30px; text-decoration:none; font-family:var(--orbitron); font-size:0.85rem; font-weight:700; transition:all 0.3s ease; box-shadow:0 0 20px rgba(37,211,102,0.3); width:100%; max-width:300px; margin:0 auto;">
+            <i class="fa-brands fa-whatsapp" style="font-size:1.2rem;"></i> CONTINUE ON WHATSAPP
+          </a>
+        `;
+        status.className = 'form-status success';
+        
+      } else {
+        throw new Error('Telegram API Error');
+      }
+    } catch (error) {
+      status.innerHTML = '<i class="fa-solid fa-circle-exclamation"></i> Error sending message. Please try WhatsApp directly.';
+      status.className = 'form-status error';
+    } finally {
+      btn.innerHTML = originalText;
+      btn.disabled = false;
+    }
+  });
+}
 
 // ========== NAVBAR SCROLL ==========
 window.addEventListener('scroll', () => {

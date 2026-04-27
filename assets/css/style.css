@@ -1289,17 +1289,21 @@ section { position: relative; z-index: 1; }
   color: var(--cyan);
   letter-spacing: 2px;
 }
-.form-group input, .form-group textarea {
+.form-group input, .form-group textarea, .form-group select {
   background: var(--card);
   border: 1px solid var(--border);
   padding: 14px;
   color: var(--text);
   font-family: 'Rajdhani', sans-serif;
-  font-size: 1rem;
+  border-radius: 8px;
   transition: all 0.3s;
   width: 100%;
 }
-.form-group input:focus, .form-group textarea:focus {
+.form-group select option {
+  background: var(--bg2);
+  color: var(--text);
+}
+.form-group input:focus, .form-group textarea:focus, .form-group select:focus {
   outline: none;
   border-color: var(--cyan);
   box-shadow: var(--glow);
@@ -1507,4 +1511,32 @@ footer {
   .avatar-hex { width: 140px; height: 140px; }
   .avatar-inner { width: 120px; height: 120px; }
   .tl-content { padding: 10px; }
+}
+
+/* ============ INTL TEL INPUT OVERRIDES ============ */
+.iti { width: 100%; display: block; }
+.iti__country-list {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  font-family: 'Rajdhani', sans-serif;
+}
+.iti__country.iti__highlight {
+  background: rgba(0, 229, 255, 0.1);
+}
+.iti__selected-dial-code { color: var(--text); }
+.iti__search-input {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 8px;
+}
+.iti__selected-flag {
+  background: transparent !important;
+}
+.iti--allow-dropdown .iti__flag-container:hover .iti__selected-flag {
+  background: rgba(0, 229, 255, 0.05) !important;
 }
